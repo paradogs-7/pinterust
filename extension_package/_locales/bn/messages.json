@@ -1,0 +1,104 @@
+{
+  "extension_name": {
+    "message": "Pinterust"
+  },
+  "extension_description": {
+    "message": "খোলা থাকা Pinterest বোর্ডের সব ছবি মূল রেজোলিউশনে একটি অসংকুচিত ZIP ফাইলে ডাউনলোড করে।"
+  },
+  "popup_title": {
+    "message": "Pinterust"
+  },
+  "popup_subtitle": {
+    "message": "মূল রেজোলিউশন · অসংকুচিত ZIP"
+  },
+  "label_language": {
+    "message": "ভাষা"
+  },
+  "label_board_name": {
+    "message": "বোর্ডের নাম"
+  },
+  "label_pin_count": {
+    "message": "সংরক্ষিত পিন"
+  },
+  "button_download_all": {
+    "message": "সব ছবি লসলেস ডাউনলোড করুন (.zip)"
+  },
+  "footer_keep_open_note": {
+    "message": "ডাউনলোড শেষ না হওয়া পর্যন্ত এই পপআপটি খোলা রাখুন।"
+  },
+  "status_checking_board": {
+    "message": "বোর্ডের তথ্য যাচাই করা হচ্ছে..."
+  },
+  "status_board_ready": {
+    "message": "বোর্ড শনাক্ত হয়েছে। লসলেস ডাউনলোডের জন্য প্রস্তুত।"
+  },
+  "status_fetching_board_metadata": {
+    "message": "বোর্ড আইডি এবং তথ্য আনা হচ্ছে..."
+  },
+  "progress_preparing_board": {
+    "message": "বোর্ড প্রস্তুত করা হচ্ছে..."
+  },
+  "status_collecting_board_pins": {
+    "message": "বোর্ডের সব ছবির লিংক সংগ্রহ করা হচ্ছে..."
+  },
+  "progress_collecting_board_pins": {
+    "message": "পৃষ্ঠা $1 স্ক্যান হয়েছে · $2 টি ছবি পাওয়া গেছে"
+  },
+  "status_downloading_images": {
+    "message": "মূল রেজোলিউশনের ছবি ডাউনলোড হচ্ছে..."
+  },
+  "progress_downloading_images": {
+    "message": "$1 / $2 টি ছবি ডাউনলোড হয়েছে"
+  },
+  "progress_downloading_images_with_failures": {
+    "message": "$1 / $2 টি ছবি ডাউনলোড হয়েছে ($3 টি ব্যর্থ)"
+  },
+  "status_building_archive": {
+    "message": "অসংকুচিত ZIP আর্কাইভ তৈরি হচ্ছে..."
+  },
+  "progress_building_archive": {
+    "message": "$1 টি ছবি প্যাকেজ করা হচ্ছে..."
+  },
+  "progress_completed": {
+    "message": "$1 টি ছবি আর্কাইভে যোগ হয়েছে।"
+  },
+  "status_download_complete": {
+    "message": "আর্কাইভ প্রস্তুত এবং ব্রাউজার ডাউনলোড ম্যানেজারে পাঠানো হয়েছে।"
+  },
+  "error_invalid_tab_address": {
+    "message": "সক্রিয় ট্যাবটির ওয়েব ঠিকানা বৈধ নয়।"
+  },
+  "error_not_pinterest_domain": {
+    "message": "এই এক্সটেনশনটি শুধুমাত্র Pinterest বোর্ড পেজে কাজ করে।"
+  },
+  "error_not_board_page": {
+    "message": "আপনি কোনো বোর্ড পেজে নেই। অনুগ্রহ করে প্রথমে একটি Pinterest বোর্ড খুলুন।"
+  },
+  "error_segment_decode_failed": {
+    "message": "বর্তমান ঠিকানা থেকে বোর্ড পাথ ডিকোড করা যায়নি।"
+  },
+  "error_board_access_denied": {
+    "message": "বোর্ডের তথ্য লোড করা যায়নি। এটি গোপন বোর্ড হলে লগ ইন করা আছে কি না নিশ্চিত করুন।"
+  },
+  "error_network_request_failed": {
+    "message": "Pinterest-এর সাথে সংযোগ করা যায়নি। আপনার সংযোগ এবং সেশন যাচাই করুন।"
+  },
+  "error_http_status": {
+    "message": "Pinterest অপ্রত্যাশিত স্ট্যাটাস কোড ফেরত দিয়েছে: HTTP $1"
+  },
+  "error_response_parse_failed": {
+    "message": "Pinterest-এর উত্তর পার্স করা যায়নি।"
+  },
+  "error_no_images_in_board": {
+    "message": "এই বোর্ডে ডাউনলোডযোগ্য কোনো ছবি পাওয়া যায়নি।"
+  },
+  "error_all_image_downloads_failed": {
+    "message": "কোনো ছবিই ডাউনলোড করা যায়নি। আপনার নেটওয়ার্ক সংযোগ যাচাই করুন।"
+  },
+  "error_archive_creation_failed": {
+    "message": "অসংকুচিত ZIP আর্কাইভ তৈরি করা যায়নি।"
+  },
+  "error_unexpected": {
+    "message": "একটি অপ্রত্যাশিত ত্রুটি ঘটেছে।"
+  }
+}

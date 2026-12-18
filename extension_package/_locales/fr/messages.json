@@ -1,0 +1,104 @@
+{
+  "extension_name": {
+    "message": "Pinterust"
+  },
+  "extension_description": {
+    "message": "Télécharge toutes les images d'un tableau Pinterest en résolution d'origine dans une archive ZIP unique non compressée."
+  },
+  "popup_title": {
+    "message": "Pinterust"
+  },
+  "popup_subtitle": {
+    "message": "Résolution d'origine · ZIP non compressé"
+  },
+  "label_language": {
+    "message": "Langue"
+  },
+  "label_board_name": {
+    "message": "Nom du tableau"
+  },
+  "label_pin_count": {
+    "message": "Épingles enregistrées"
+  },
+  "button_download_all": {
+    "message": "Télécharger toutes les images sans perte (.zip)"
+  },
+  "footer_keep_open_note": {
+    "message": "Gardez cette fenêtre ouverte jusqu'à la fin du téléchargement."
+  },
+  "status_checking_board": {
+    "message": "Vérification des détails du tableau..."
+  },
+  "status_board_ready": {
+    "message": "Tableau détecté. Prêt pour le téléchargement sans perte."
+  },
+  "status_fetching_board_metadata": {
+    "message": "Récupération de l'identifiant et des métadonnées du tableau..."
+  },
+  "progress_preparing_board": {
+    "message": "Préparation du tableau..."
+  },
+  "status_collecting_board_pins": {
+    "message": "Collecte de tous les liens d'images du tableau..."
+  },
+  "progress_collecting_board_pins": {
+    "message": "Page $1 analysée · $2 images trouvées"
+  },
+  "status_downloading_images": {
+    "message": "Téléchargement des images en résolution d'origine..."
+  },
+  "progress_downloading_images": {
+    "message": "$1 / $2 images téléchargées"
+  },
+  "progress_downloading_images_with_failures": {
+    "message": "$1 / $2 images téléchargées ($3 échouées)"
+  },
+  "status_building_archive": {
+    "message": "Création de l'archive ZIP non compressée..."
+  },
+  "progress_building_archive": {
+    "message": "Empaquetage de $1 images..."
+  },
+  "progress_completed": {
+    "message": "$1 images ajoutées à l'archive."
+  },
+  "status_download_complete": {
+    "message": "L'archive est prête et transmise au gestionnaire de téléchargements."
+  },
+  "error_invalid_tab_address": {
+    "message": "L'onglet actif ne possède pas d'adresse web valide."
+  },
+  "error_not_pinterest_domain": {
+    "message": "Cette extension fonctionne uniquement sur les pages de tableaux Pinterest."
+  },
+  "error_not_board_page": {
+    "message": "Vous n'êtes pas sur une page de tableau. Veuillez ouvrir un tableau Pinterest."
+  },
+  "error_segment_decode_failed": {
+    "message": "Impossible de décoder le chemin du tableau depuis l'adresse actuelle."
+  },
+  "error_board_access_denied": {
+    "message": "Impossible de charger les métadonnées du tableau. Vérifiez votre connexion s'il s'agit d'un tableau secret."
+  },
+  "error_network_request_failed": {
+    "message": "Impossible de joindre Pinterest. Vérifiez votre connexion et votre session."
+  },
+  "error_http_status": {
+    "message": "Pinterest a renvoyé un code d'état inattendu : HTTP $1"
+  },
+  "error_response_parse_failed": {
+    "message": "Impossible d'analyser la réponse de Pinterest."
+  },
+  "error_no_images_in_board": {
+    "message": "Aucune image téléchargeable n'a été trouvée dans ce tableau."
+  },
+  "error_all_image_downloads_failed": {
+    "message": "Aucune image n'a pu être téléchargée. Vérifiez votre connexion réseau."
+  },
+  "error_archive_creation_failed": {
+    "message": "Impossible de créer l'archive ZIP non compressée."
+  },
+  "error_unexpected": {
+    "message": "Une erreur inattendue s'est produite."
+  }
+}

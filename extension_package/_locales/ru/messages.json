@@ -1,0 +1,104 @@
+{
+  "extension_name": {
+    "message": "Pinterust"
+  },
+  "extension_description": {
+    "message": "Скачивает все изображения с открытой доски Pinterest в исходном разрешении в один несжатый ZIP-архив."
+  },
+  "popup_title": {
+    "message": "Pinterust"
+  },
+  "popup_subtitle": {
+    "message": "Исходное разрешение · Несжатый ZIP"
+  },
+  "label_language": {
+    "message": "Язык"
+  },
+  "label_board_name": {
+    "message": "Название доски"
+  },
+  "label_pin_count": {
+    "message": "Сохранённые пины"
+  },
+  "button_download_all": {
+    "message": "Скачать все изображения без потерь (.zip)"
+  },
+  "footer_keep_open_note": {
+    "message": "Не закрывайте это окно до завершения загрузки."
+  },
+  "status_checking_board": {
+    "message": "Проверка данных доски..."
+  },
+  "status_board_ready": {
+    "message": "Доска обнаружена. Готово к загрузке без потерь."
+  },
+  "status_fetching_board_metadata": {
+    "message": "Получение идентификатора и метаданных доски..."
+  },
+  "progress_preparing_board": {
+    "message": "Подготовка доски..."
+  },
+  "status_collecting_board_pins": {
+    "message": "Сбор всех ссылок на изображения доски..."
+  },
+  "progress_collecting_board_pins": {
+    "message": "Просканирована страница $1 · найдено $2 изображений"
+  },
+  "status_downloading_images": {
+    "message": "Загрузка изображений в исходном разрешении..."
+  },
+  "progress_downloading_images": {
+    "message": "Загружено $1 / $2 изображений"
+  },
+  "progress_downloading_images_with_failures": {
+    "message": "Загружено $1 / $2 изображений ($3 ошибок)"
+  },
+  "status_building_archive": {
+    "message": "Создание несжатого ZIP-архива..."
+  },
+  "progress_building_archive": {
+    "message": "Упаковка $1 изображений..."
+  },
+  "progress_completed": {
+    "message": "$1 изображений добавлено в архив."
+  },
+  "status_download_complete": {
+    "message": "Архив готов и передан менеджеру загрузок браузера."
+  },
+  "error_invalid_tab_address": {
+    "message": "Активная вкладка не содержит допустимый веб-адрес."
+  },
+  "error_not_pinterest_domain": {
+    "message": "Это расширение работает только на страницах досок Pinterest."
+  },
+  "error_not_board_page": {
+    "message": "Вы не на странице доски. Пожалуйста, сначала откройте доску Pinterest."
+  },
+  "error_segment_decode_failed": {
+    "message": "Не удалось декодировать путь доски из текущего адреса."
+  },
+  "error_board_access_denied": {
+    "message": "Не удалось загрузить данные доски. Убедитесь, что вы вошли в аккаунт, если доска секретная."
+  },
+  "error_network_request_failed": {
+    "message": "Не удалось подключиться к Pinterest. Проверьте соединение и активную сессию."
+  },
+  "error_http_status": {
+    "message": "Pinterest вернул неожиданный код состояния: HTTP $1"
+  },
+  "error_response_parse_failed": {
+    "message": "Не удалось разобрать ответ от Pinterest."
+  },
+  "error_no_images_in_board": {
+    "message": "На этой доске не найдено изображений для загрузки."
+  },
+  "error_all_image_downloads_failed": {
+    "message": "Не удалось загрузить ни одного изображения. Проверьте подключение к сети."
+  },
+  "error_archive_creation_failed": {
+    "message": "Не удалось создать несжатый ZIP-архив."
+  },
+  "error_unexpected": {
+    "message": "Произошла непредвиденная ошибка."
+  }
+}

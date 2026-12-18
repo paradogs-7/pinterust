@@ -1,0 +1,104 @@
+{
+  "extension_name": {
+    "message": "Pinterust"
+  },
+  "extension_description": {
+    "message": "Açık olan Pinterest panosundaki tüm görselleri orijinal çözünürlükte, sıkıştırmasız tek bir ZIP arşivi olarak indirir."
+  },
+  "popup_title": {
+    "message": "Pinterust"
+  },
+  "popup_subtitle": {
+    "message": "Orijinal çözünürlük · Sıkıştırmasız ZIP"
+  },
+  "label_language": {
+    "message": "Dil"
+  },
+  "label_board_name": {
+    "message": "Pano Adı"
+  },
+  "label_pin_count": {
+    "message": "Kayıtlı Pin Sayısı"
+  },
+  "button_download_all": {
+    "message": "Tüm Görselleri Kayıpsız İndir (.zip)"
+  },
+  "footer_keep_open_note": {
+    "message": "İndirme tamamlanana kadar bu pencereyi açık tutun."
+  },
+  "status_checking_board": {
+    "message": "Pano bilgileri kontrol ediliyor..."
+  },
+  "status_board_ready": {
+    "message": "Pano algılandı. Kayıpsız indirmeye hazır."
+  },
+  "status_fetching_board_metadata": {
+    "message": "Pano kimliği ve bilgileri alınıyor..."
+  },
+  "progress_preparing_board": {
+    "message": "Pano hazırlanıyor..."
+  },
+  "status_collecting_board_pins": {
+    "message": "Panodaki tüm görsel bağlantıları toplanıyor..."
+  },
+  "progress_collecting_board_pins": {
+    "message": "Sayfa $1 tarandı · $2 görsel bulundu"
+  },
+  "status_downloading_images": {
+    "message": "Orijinal çözünürlüklü görseller indiriliyor..."
+  },
+  "progress_downloading_images": {
+    "message": "$1 / $2 görsel indirildi"
+  },
+  "progress_downloading_images_with_failures": {
+    "message": "$1 / $2 görsel indirildi ($3 başarısız)"
+  },
+  "status_building_archive": {
+    "message": "Sıkıştırmasız ZIP arşivi oluşturuluyor..."
+  },
+  "progress_building_archive": {
+    "message": "$1 görsel paketleniyor..."
+  },
+  "progress_completed": {
+    "message": "$1 görsel arşive eklendi."
+  },
+  "status_download_complete": {
+    "message": "İndirme hazırlandı ve tarayıcı indirme yöneticisine aktarıldı."
+  },
+  "error_invalid_tab_address": {
+    "message": "Aktif sekmenin adresi geçerli bir web adresi değil."
+  },
+  "error_not_pinterest_domain": {
+    "message": "Bu eklenti yalnızca Pinterest pano sayfalarında çalışır."
+  },
+  "error_not_board_page": {
+    "message": "Şu anda bir pano sayfasında değilsiniz. Lütfen bir Pinterest panosu açın."
+  },
+  "error_segment_decode_failed": {
+    "message": "Pano adresindeki yol çözümlenemedi."
+  },
+  "error_board_access_denied": {
+    "message": "Pano bilgisi alınamadı. Gizli pano ise giriş yaptığınızdan emin olun."
+  },
+  "error_network_request_failed": {
+    "message": "Pinterest sunucusuna bağlanılamadı. Oturumunuzun açık olduğundan emin olun."
+  },
+  "error_http_status": {
+    "message": "Pinterest sunucusu beklenmeyen bir durum kodu döndürdü: HTTP $1"
+  },
+  "error_response_parse_failed": {
+    "message": "Pinterest yanıtı çözümlenemedi."
+  },
+  "error_no_images_in_board": {
+    "message": "Bu panoda indirilebilecek hiçbir görsel bulunamadı."
+  },
+  "error_all_image_downloads_failed": {
+    "message": "Görsellerin hiçbiri indirilemedi. İnternet bağlantınızı kontrol edin."
+  },
+  "error_archive_creation_failed": {
+    "message": "Sıkıştırmasız ZIP arşivi oluşturulamadı."
+  },
+  "error_unexpected": {
+    "message": "Beklenmeyen bir hata oluştu."
+  }
+}

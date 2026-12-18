@@ -1,0 +1,69 @@
+{
+  "manifest_version": 3,
+  "default_locale": "en",
+  "name": "__MSG_extension_name__",
+  "version": "0.3.0",
+  "description": "__MSG_extension_description__",
+  "permissions": [
+    "activeTab",
+    "downloads"
+  ],
+  "host_permissions": [
+    "*://*.pinterest.com/*",
+    "*://*.pinterest.co.uk/*",
+    "*://*.pinterest.de/*",
+    "*://*.pinterest.fr/*",
+    "*://*.pinterest.ca/*",
+    "*://*.pinterest.jp/*",
+    "*://*.pinterest.es/*",
+    "*://*.pinterest.it/*",
+    "*://*.pinterest.at/*",
+    "*://*.pinterest.ch/*",
+    "*://*.pinterest.dk/*",
+    "*://*.pinterest.ie/*",
+    "*://*.pinterest.nz/*",
+    "*://*.pinterest.ph/*",
+    "*://*.pinterest.pt/*",
+    "*://*.pinterest.ru/*",
+    "*://*.pinterest.se/*",
+    "*://*.pinterest.cl/*",
+    "*://*.pinterest.be/*",
+    "*://*.pinterest.nl/*",
+    "*://*.pinterest.co.kr/*",
+    "*://*.pinterest.co.in/*",
+    "*://*.pinterest.com.au/*",
+    "*://*.pinterest.com.mx/*",
+    "*://*.pinterest.com.br/*",
+    "*://*.pinterest.com.ar/*",
+    "*://*.pinterest.com.co/*",
+    "*://*.pinterest.com.pe/*",
+    "*://*.pinterest.com.ec/*",
+    "*://*.pinterest.com.uy/*",
+    "*://*.pinterest.com.ve/*",
+    "*://*.pinterest.com.bo/*",
+    "*://*.pinterest.com.py/*",
+    "*://*.pinterest.com.tr/*",
+    "*://*.pinimg.com/*"
+  ],
+  "action": {
+    "default_title": "__MSG_extension_name__",
+    "default_popup": "popup_user_interface/board_download_popup_panel.html",
+    "default_icon": {
+      "48": "extension_icons/extension_icon_48.png",
+      "128": "extension_icons/extension_icon_128.png"
+    }
+  },
+  "icons": {
+    "48": "extension_icons/extension_icon_48.png",
+    "128": "extension_icons/extension_icon_128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "pinterust@local.extension",
+      "strict_min_version": "109.0"
+    }
+  }
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-localization-key="extension_name">Pinterust</title>
+    <link rel="stylesheet" href="board_download_popup_panel_styles.css">
+</head>
+<body>
+    <main class="popup_container">
+        <header class="popup_header">
+            <div class="header_identity_group">
+                <div class="brand_badge">P</div>
+                <div class="header_text_group">
+                    <h1 class="popup_title" data-localization-key="popup_title">Pinterust</h1>
+                    <p class="popup_subtitle" data-localization-key="popup_subtitle">Original resolution · Uncompressed ZIP</p>
+                </div>
+            </div>
+            <select id="interface_language_selector" class="language_selector" aria-label="Language">
+                <option value="en">English</option>
+                <option value="zh_CN">简体中文</option>
+                <option value="hi">हिन्दी</option>
+                <option value="es">Español</option>
+                <option value="fr">Français</option>
+                <option value="ar">العربية</option>
+                <option value="bn">বাংলা</option>
+                <option value="pt_BR">Português</option>
+                <option value="ru">Русский</option>
+                <option value="tr">Türkçe</option>
+            </select>
+        </header>
+
+        <section id="board_summary_card" class="board_summary_card" hidden>
+            <div class="board_summary_row">
+                <span class="board_summary_label" data-localization-key="label_board_name">Board Name</span>
+                <strong id="detected_board_name_text" class="board_summary_value"></strong>
+            </div>
+            <div class="board_summary_row">
+                <span class="board_summary_label" data-localization-key="label_pin_count">Saved Pins</span>
+                <strong id="detected_pin_count_text" class="board_summary_value"></strong>
+            </div>
+        </section>
+
+        <section id="status_message_panel" class="status_message_panel" role="status" aria-live="polite" data-localization-key="status_checking_board">
+            Checking board details...
+        </section>
+
+        <section id="progress_indicator_section" class="progress_indicator_section" hidden>
+            <div class="progress_bar_track">
+                <div id="progress_bar_fill" class="progress_bar_fill"></div>
+            </div>
+            <p id="progress_detail_text" class="progress_detail_text"></p>
+        </section>
+
+        <button id="start_board_download_button" class="primary_download_button" type="button" disabled data-localization-key="button_download_all">
+            Download All Images Losslessly (.zip)
+        </button>
+
+        <p class="popup_footer_note" data-localization-key="footer_keep_open_note">
+            Keep this popup open until the download finishes.
+        </p>
+    </main>
+
+    <script type="module" src="board_download_popup_panel_controller.js"></script>
+</body>
+</html>

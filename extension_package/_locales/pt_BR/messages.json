@@ -1,0 +1,104 @@
+{
+  "extension_name": {
+    "message": "Pinterust"
+  },
+  "extension_description": {
+    "message": "Baixa todas as imagens de uma pasta do Pinterest em resolução original em um único arquivo ZIP sem compressão."
+  },
+  "popup_title": {
+    "message": "Pinterust"
+  },
+  "popup_subtitle": {
+    "message": "Resolução original · ZIP sem compressão"
+  },
+  "label_language": {
+    "message": "Idioma"
+  },
+  "label_board_name": {
+    "message": "Nome da pasta"
+  },
+  "label_pin_count": {
+    "message": "Pins salvos"
+  },
+  "button_download_all": {
+    "message": "Baixar todas as imagens sem perdas (.zip)"
+  },
+  "footer_keep_open_note": {
+    "message": "Mantenha esta janela aberta até o download terminar."
+  },
+  "status_checking_board": {
+    "message": "Verificando detalhes da pasta..."
+  },
+  "status_board_ready": {
+    "message": "Pasta detectada. Pronto para baixar sem perdas."
+  },
+  "status_fetching_board_metadata": {
+    "message": "Obtendo identificador e metadados da pasta..."
+  },
+  "progress_preparing_board": {
+    "message": "Preparando pasta..."
+  },
+  "status_collecting_board_pins": {
+    "message": "Coletando todos os links de imagens da pasta..."
+  },
+  "progress_collecting_board_pins": {
+    "message": "Página $1 verificada · $2 imagens encontradas"
+  },
+  "status_downloading_images": {
+    "message": "Baixando imagens em resolução original..."
+  },
+  "progress_downloading_images": {
+    "message": "$1 / $2 imagens baixadas"
+  },
+  "progress_downloading_images_with_failures": {
+    "message": "$1 / $2 imagens baixadas ($3 falharam)"
+  },
+  "status_building_archive": {
+    "message": "Criando arquivo ZIP sem compressão..."
+  },
+  "progress_building_archive": {
+    "message": "Empacotando $1 imagens..."
+  },
+  "progress_completed": {
+    "message": "$1 imagens adicionadas ao arquivo."
+  },
+  "status_download_complete": {
+    "message": "Arquivo pronto e enviado ao gerenciador de downloads do navegador."
+  },
+  "error_invalid_tab_address": {
+    "message": "A aba ativa não possui um endereço web válido."
+  },
+  "error_not_pinterest_domain": {
+    "message": "Esta extensão funciona apenas em páginas de pastas do Pinterest."
+  },
+  "error_not_board_page": {
+    "message": "Você não está em uma página de pasta. Abra uma pasta do Pinterest primeiro."
+  },
+  "error_segment_decode_failed": {
+    "message": "Não foi possível decodificar o caminho da pasta a partir do endereço atual."
+  },
+  "error_board_access_denied": {
+    "message": "Não foi possível carregar os dados da pasta. Verifique se você está conectado caso seja uma pasta secreta."
+  },
+  "error_network_request_failed": {
+    "message": "Não foi possível conectar ao Pinterest. Verifique sua conexão e sessão ativa."
+  },
+  "error_http_status": {
+    "message": "O Pinterest retornou um código de status inesperado: HTTP $1"
+  },
+  "error_response_parse_failed": {
+    "message": "Não foi possível interpretar a resposta do Pinterest."
+  },
+  "error_no_images_in_board": {
+    "message": "Nenhuma imagem disponível para download foi encontrada nesta pasta."
+  },
+  "error_all_image_downloads_failed": {
+    "message": "Nenhuma imagem pôde ser baixada. Verifique sua conexão de rede."
+  },
+  "error_archive_creation_failed": {
+    "message": "Não foi possível criar o arquivo ZIP sem compressão."
+  },
+  "error_unexpected": {
+    "message": "Ocorreu um erro inesperado."
+  }
+}

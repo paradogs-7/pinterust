@@ -1,0 +1,104 @@
+{
+  "extension_name": {
+    "message": "Pinterust"
+  },
+  "extension_description": {
+    "message": "Descarga todas las imágenes de un tablero de Pinterest en resolución original dentro de un único archivo ZIP sin compresión."
+  },
+  "popup_title": {
+    "message": "Pinterust"
+  },
+  "popup_subtitle": {
+    "message": "Resolución original · ZIP sin compresión"
+  },
+  "label_language": {
+    "message": "Idioma"
+  },
+  "label_board_name": {
+    "message": "Nombre del tablero"
+  },
+  "label_pin_count": {
+    "message": "Pines guardados"
+  },
+  "button_download_all": {
+    "message": "Descargar todas las imágenes sin pérdida (.zip)"
+  },
+  "footer_keep_open_note": {
+    "message": "Mantén esta ventana abierta hasta que finalice la descarga."
+  },
+  "status_checking_board": {
+    "message": "Comprobando detalles del tablero..."
+  },
+  "status_board_ready": {
+    "message": "Tablero detectado. Listo para descargar sin pérdida."
+  },
+  "status_fetching_board_metadata": {
+    "message": "Obteniendo identificador y metadatos del tablero..."
+  },
+  "progress_preparing_board": {
+    "message": "Preparando tablero..."
+  },
+  "status_collecting_board_pins": {
+    "message": "Recopilando todos los enlaces de imágenes del tablero..."
+  },
+  "progress_collecting_board_pins": {
+    "message": "Página $1 analizada · $2 imágenes encontradas"
+  },
+  "status_downloading_images": {
+    "message": "Descargando imágenes en resolución original..."
+  },
+  "progress_downloading_images": {
+    "message": "$1 / $2 imágenes descargadas"
+  },
+  "progress_downloading_images_with_failures": {
+    "message": "$1 / $2 imágenes descargadas ($3 fallidas)"
+  },
+  "status_building_archive": {
+    "message": "Creando archivo ZIP sin compresión..."
+  },
+  "progress_building_archive": {
+    "message": "Empaquetando $1 imágenes..."
+  },
+  "progress_completed": {
+    "message": "$1 imágenes añadidas al archivo."
+  },
+  "status_download_complete": {
+    "message": "El archivo está listo y se ha enviado al gestor de descargas del navegador."
+  },
+  "error_invalid_tab_address": {
+    "message": "La pestaña activa no tiene una dirección web válida."
+  },
+  "error_not_pinterest_domain": {
+    "message": "Esta extensión solo funciona en páginas de tableros de Pinterest."
+  },
+  "error_not_board_page": {
+    "message": "No estás en la página de un tablero. Abre primero un tablero de Pinterest."
+  },
+  "error_segment_decode_failed": {
+    "message": "No se pudo decodificar la ruta del tablero desde la dirección actual."
+  },
+  "error_board_access_denied": {
+    "message": "No se pudieron cargar los datos del tablero. Asegúrate de haber iniciado sesión si es un tablero secreto."
+  },
+  "error_network_request_failed": {
+    "message": "No se pudo conectar con Pinterest. Comprueba tu conexión y sesión activa."
+  },
+  "error_http_status": {
+    "message": "Pinterest devolvió un código de estado inesperado: HTTP $1"
+  },
+  "error_response_parse_failed": {
+    "message": "No se pudo interpretar la respuesta de Pinterest."
+  },
+  "error_no_images_in_board": {
+    "message": "No se encontraron imágenes descargables en este tablero."
+  },
+  "error_all_image_downloads_failed": {
+    "message": "No se pudo descargar ninguna imagen. Comprueba tu conexión de red."
+  },
+  "error_archive_creation_failed": {
+    "message": "No se pudo crear el archivo ZIP sin compresión."
+  },
+  "error_unexpected": {
+    "message": "Ocurrió un error inesperado."
+  }
+}

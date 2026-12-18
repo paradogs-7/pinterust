@@ -1,0 +1,31 @@
+[package]
+name = "pinterust"
+version = "0.3.0"
+edition = "2021"
+
+[lib]
+path = "source_code/library_entry_point.rs"
+crate-type = ["cdylib"]
+
+[dependencies]
+futures = "0.3"
+js-sys = "0.3"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+wasm-bindgen = "0.2"
+wasm-bindgen-futures = "0.4"
+web-sys = { version = "0.3.72", features = [
+    "Headers",
+    "Request",
+    "RequestCredentials",
+    "RequestInit",
+    "RequestMode",
+    "Response",
+    "Url",
+    "Window",
+] }
+zip = { version = "2.2", default-features = false }
+
+[profile.release]
+opt-level = "s"
+lto = true

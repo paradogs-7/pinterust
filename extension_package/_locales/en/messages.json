@@ -1,0 +1,104 @@
+{
+  "extension_name": {
+    "message": "Pinterust"
+  },
+  "extension_description": {
+    "message": "Downloads all images from an open Pinterest board at original resolution into a single uncompressed ZIP archive."
+  },
+  "popup_title": {
+    "message": "Pinterust"
+  },
+  "popup_subtitle": {
+    "message": "Original resolution · Uncompressed ZIP"
+  },
+  "label_language": {
+    "message": "Language"
+  },
+  "label_board_name": {
+    "message": "Board Name"
+  },
+  "label_pin_count": {
+    "message": "Saved Pins"
+  },
+  "button_download_all": {
+    "message": "Download All Images Losslessly (.zip)"
+  },
+  "footer_keep_open_note": {
+    "message": "Keep this popup open until the download finishes."
+  },
+  "status_checking_board": {
+    "message": "Checking board details..."
+  },
+  "status_board_ready": {
+    "message": "Board detected. Ready for lossless download."
+  },
+  "status_fetching_board_metadata": {
+    "message": "Fetching board identifier and metadata..."
+  },
+  "progress_preparing_board": {
+    "message": "Preparing board..."
+  },
+  "status_collecting_board_pins": {
+    "message": "Collecting all image links in the board..."
+  },
+  "progress_collecting_board_pins": {
+    "message": "Scanned page $1 · $2 images found"
+  },
+  "status_downloading_images": {
+    "message": "Downloading original-resolution images..."
+  },
+  "progress_downloading_images": {
+    "message": "$1 / $2 images downloaded"
+  },
+  "progress_downloading_images_with_failures": {
+    "message": "$1 / $2 images downloaded ($3 failed)"
+  },
+  "status_building_archive": {
+    "message": "Building uncompressed ZIP archive..."
+  },
+  "progress_building_archive": {
+    "message": "Packaging $1 images..."
+  },
+  "progress_completed": {
+    "message": "$1 images added to the archive."
+  },
+  "status_download_complete": {
+    "message": "Archive is ready and handed off to your browser download manager."
+  },
+  "error_invalid_tab_address": {
+    "message": "The active tab does not have a valid web address."
+  },
+  "error_not_pinterest_domain": {
+    "message": "This extension only works on Pinterest board pages."
+  },
+  "error_not_board_page": {
+    "message": "You are not on a board page. Please open a Pinterest board first."
+  },
+  "error_segment_decode_failed": {
+    "message": "Could not decode the board path from the current address."
+  },
+  "error_board_access_denied": {
+    "message": "Could not load board metadata. Make sure you are signed in if this is a secret board."
+  },
+  "error_network_request_failed": {
+    "message": "Could not reach Pinterest. Check your connection and active session."
+  },
+  "error_http_status": {
+    "message": "Pinterest returned an unexpected status code: HTTP $1"
+  },
+  "error_response_parse_failed": {
+    "message": "Could not parse the response from Pinterest."
+  },
+  "error_no_images_in_board": {
+    "message": "No downloadable images were found in this board."
+  },
+  "error_all_image_downloads_failed": {
+    "message": "None of the images could be downloaded. Check your network connection."
+  },
+  "error_archive_creation_failed": {
+    "message": "Could not create the uncompressed ZIP archive."
+  },
+  "error_unexpected": {
+    "message": "An unexpected error occurred."
+  }
+}

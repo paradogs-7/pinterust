@@ -1,0 +1,104 @@
+{
+  "extension_name": {
+    "message": "Pinterust"
+  },
+  "extension_description": {
+    "message": "खुले हुए Pinterest बोर्ड की सभी छवियों को मूल रिज़ॉल्यूशन में एक बिना संपीड़ित ZIP फ़ाइल में डाउनलोड करता है।"
+  },
+  "popup_title": {
+    "message": "Pinterust"
+  },
+  "popup_subtitle": {
+    "message": "मूल रिज़ॉल्यूशन · बिना संपीड़ित ZIP"
+  },
+  "label_language": {
+    "message": "भाषा"
+  },
+  "label_board_name": {
+    "message": "बोर्ड का नाम"
+  },
+  "label_pin_count": {
+    "message": "सहेजे गए पिन"
+  },
+  "button_download_all": {
+    "message": "सभी छवियाँ लॉसलेस डाउनलोड करें (.zip)"
+  },
+  "footer_keep_open_note": {
+    "message": "डाउनलोड पूरा होने तक इस पॉपअप को खुला रखें।"
+  },
+  "status_checking_board": {
+    "message": "बोर्ड विवरण जाँचा जा रहा है..."
+  },
+  "status_board_ready": {
+    "message": "बोर्ड मिल गया। लॉसलेस डाउनलोड के लिए तैयार।"
+  },
+  "status_fetching_board_metadata": {
+    "message": "बोर्ड पहचान और विवरण प्राप्त किया जा रहा है..."
+  },
+  "progress_preparing_board": {
+    "message": "बोर्ड तैयार किया जा रहा है..."
+  },
+  "status_collecting_board_pins": {
+    "message": "बोर्ड के सभी छवि लिंक एकत्र किए जा रहे हैं..."
+  },
+  "progress_collecting_board_pins": {
+    "message": "पृष्ठ $1 स्कैन किया गया · $2 छवियाँ मिलीं"
+  },
+  "status_downloading_images": {
+    "message": "मूल रिज़ॉल्यूशन छवियाँ डाउनलोड की जा रही हैं..."
+  },
+  "progress_downloading_images": {
+    "message": "$1 / $2 छवियाँ डाउनलोड हुईं"
+  },
+  "progress_downloading_images_with_failures": {
+    "message": "$1 / $2 छवियाँ डाउनलोड हुईं ($3 विफल)"
+  },
+  "status_building_archive": {
+    "message": "बिना संपीड़ित ZIP आर्काइव बनाया जा रहा है..."
+  },
+  "progress_building_archive": {
+    "message": "$1 छवियाँ पैक की जा रही हैं..."
+  },
+  "progress_completed": {
+    "message": "$1 छवियाँ आर्काइव में जोड़ी गईं।"
+  },
+  "status_download_complete": {
+    "message": "आर्काइव तैयार है और ब्राउज़र डाउनलोड प्रबंधक को भेज दिया गया है।"
+  },
+  "error_invalid_tab_address": {
+    "message": "सक्रिय टैब का वेब पता मान्य नहीं है।"
+  },
+  "error_not_pinterest_domain": {
+    "message": "यह एक्सटेंशन केवल Pinterest बोर्ड पृष्ठों पर काम करता है।"
+  },
+  "error_not_board_page": {
+    "message": "आप बोर्ड पृष्ठ पर नहीं हैं। कृपया पहले एक Pinterest बोर्ड खोलें।"
+  },
+  "error_segment_decode_failed": {
+    "message": "वर्तमान पते से बोर्ड पथ डिकोड नहीं किया जा सका।"
+  },
+  "error_board_access_denied": {
+    "message": "बोर्ड विवरण लोड नहीं हो सका। यदि यह गुप्त बोर्ड है तो लॉग इन होना सुनिश्चित करें।"
+  },
+  "error_network_request_failed": {
+    "message": "Pinterest से संपर्क नहीं हो सका। अपना कनेक्शन और सत्र जाँचें।"
+  },
+  "error_http_status": {
+    "message": "Pinterest ने अप्रत्याशित स्थिति कोड लौटाया: HTTP $1"
+  },
+  "error_response_parse_failed": {
+    "message": "Pinterest के उत्तर को पढ़ा नहीं जा सका।"
+  },
+  "error_no_images_in_board": {
+    "message": "इस बोर्ड में डाउनलोड करने योग्य कोई छवि नहीं मिली।"
+  },
+  "error_all_image_downloads_failed": {
+    "message": "कोई भी छवि डाउनलोड नहीं हो सकी। अपना नेटवर्क कनेक्शन जाँचें।"
+  },
+  "error_archive_creation_failed": {
+    "message": "बिना संपीड़ित ZIP आर्काइव नहीं बनाया जा सका।"
+  },
+  "error_unexpected": {
+    "message": "एक अप्रत्याशित त्रुटि हुई।"
+  }
+}

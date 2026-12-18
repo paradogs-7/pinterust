@@ -1,0 +1,104 @@
+{
+  "extension_name": {
+    "message": "Pinterust"
+  },
+  "extension_description": {
+    "message": "以原始分辨率下载当前打开的 Pinterest 画板中的所有图片，并打包为单个未压缩的 ZIP 文件。"
+  },
+  "popup_title": {
+    "message": "Pinterust"
+  },
+  "popup_subtitle": {
+    "message": "原始分辨率 · 未压缩 ZIP"
+  },
+  "label_language": {
+    "message": "语言"
+  },
+  "label_board_name": {
+    "message": "画板名称"
+  },
+  "label_pin_count": {
+    "message": "已保存的 Pin"
+  },
+  "button_download_all": {
+    "message": "无损下载全部图片 (.zip)"
+  },
+  "footer_keep_open_note": {
+    "message": "下载完成前请保持此弹窗打开。"
+  },
+  "status_checking_board": {
+    "message": "正在检查画板信息..."
+  },
+  "status_board_ready": {
+    "message": "已检测到画板，准备无损下载。"
+  },
+  "status_fetching_board_metadata": {
+    "message": "正在获取画板标识和元数据..."
+  },
+  "progress_preparing_board": {
+    "message": "正在准备画板..."
+  },
+  "status_collecting_board_pins": {
+    "message": "正在收集画板中的所有图片链接..."
+  },
+  "progress_collecting_board_pins": {
+    "message": "已扫描第 $1 页 · 找到 $2 张图片"
+  },
+  "status_downloading_images": {
+    "message": "正在下载原始分辨率图片..."
+  },
+  "progress_downloading_images": {
+    "message": "已下载 $1 / $2 张图片"
+  },
+  "progress_downloading_images_with_failures": {
+    "message": "已下载 $1 / $2 张图片（$3 张失败）"
+  },
+  "status_building_archive": {
+    "message": "正在生成未压缩 ZIP 压缩包..."
+  },
+  "progress_building_archive": {
+    "message": "正在打包 $1 张图片..."
+  },
+  "progress_completed": {
+    "message": "已将 $1 张图片添加到压缩包。"
+  },
+  "status_download_complete": {
+    "message": "压缩包已准备好并交由浏览器下载管理器保存。"
+  },
+  "error_invalid_tab_address": {
+    "message": "当前标签页没有有效的网址。"
+  },
+  "error_not_pinterest_domain": {
+    "message": "此扩展仅适用于 Pinterest 画板页面。"
+  },
+  "error_not_board_page": {
+    "message": "当前不在画板页面，请先打开一个 Pinterest 画板。"
+  },
+  "error_segment_decode_failed": {
+    "message": "无法解析当前地址中的画板路径。"
+  },
+  "error_board_access_denied": {
+    "message": "无法读取画板信息。如果是私密画板，请确认已登录账号。"
+  },
+  "error_network_request_failed": {
+    "message": "无法连接到 Pinterest，请检查网络和登录状态。"
+  },
+  "error_http_status": {
+    "message": "Pinterest 返回了异常状态码：HTTP $1"
+  },
+  "error_response_parse_failed": {
+    "message": "无法解析 Pinterest 的响应数据。"
+  },
+  "error_no_images_in_board": {
+    "message": "此画板中未找到可下载的图片。"
+  },
+  "error_all_image_downloads_failed": {
+    "message": "所有图片均下载失败，请检查网络连接。"
+  },
+  "error_archive_creation_failed": {
+    "message": "无法创建未压缩的 ZIP 压缩包。"
+  },
+  "error_unexpected": {
+    "message": "发生未知错误。"
+  }
+}

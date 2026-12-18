@@ -1,0 +1,104 @@
+{
+  "extension_name": {
+    "message": "Pinterust"
+  },
+  "extension_description": {
+    "message": "تقوم بتنزيل جميع الصور من لوحة Pinterest المفتوحة بالدقة الأصلية في ملف ZIP واحد غير مضغوط."
+  },
+  "popup_title": {
+    "message": "Pinterust"
+  },
+  "popup_subtitle": {
+    "message": "الدقة الأصلية · ملف ZIP غير مضغوط"
+  },
+  "label_language": {
+    "message": "اللغة"
+  },
+  "label_board_name": {
+    "message": "اسم اللوحة"
+  },
+  "label_pin_count": {
+    "message": "الدبابيس المحفوظة"
+  },
+  "button_download_all": {
+    "message": "تنزيل جميع الصور بدون فقدان (.zip)"
+  },
+  "footer_keep_open_note": {
+    "message": "أبقِ هذه النافذة مفتوحة حتى يكتمل التنزيل."
+  },
+  "status_checking_board": {
+    "message": "جارٍ التحقق من تفاصيل اللوحة..."
+  },
+  "status_board_ready": {
+    "message": "تم اكتشاف اللوحة. جاهز للتنزيل بدون فقدان."
+  },
+  "status_fetching_board_metadata": {
+    "message": "جارٍ جلب معرّف اللوحة وبياناتها..."
+  },
+  "progress_preparing_board": {
+    "message": "جارٍ تحضير اللوحة..."
+  },
+  "status_collecting_board_pins": {
+    "message": "جارٍ جمع جميع روابط الصور في اللوحة..."
+  },
+  "progress_collecting_board_pins": {
+    "message": "تم فحص الصفحة $1 · تم العثور على $2 صورة"
+  },
+  "status_downloading_images": {
+    "message": "جارٍ تنزيل الصور بالدقة الأصلية..."
+  },
+  "progress_downloading_images": {
+    "message": "تم تنزيل $1 / $2 صورة"
+  },
+  "progress_downloading_images_with_failures": {
+    "message": "تم تنزيل $1 / $2 صورة (فشل $3)"
+  },
+  "status_building_archive": {
+    "message": "جارٍ إنشاء أرشيف ZIP غير مضغوط..."
+  },
+  "progress_building_archive": {
+    "message": "جارٍ تجميع $1 صورة..."
+  },
+  "progress_completed": {
+    "message": "تمت إضافة $1 صورة إلى الأرشيف."
+  },
+  "status_download_complete": {
+    "message": "الأرشيف جاهز وتم تسليمه إلى مدير التنزيلات في المتصفح."
+  },
+  "error_invalid_tab_address": {
+    "message": "لا يحتوي التبويب النشط على عنوان ويب صالح."
+  },
+  "error_not_pinterest_domain": {
+    "message": "تعمل هذه الإضافة فقط على صفحات لوحات Pinterest."
+  },
+  "error_not_board_page": {
+    "message": "أنت لست في صفحة لوحة. يرجى فتح لوحة Pinterest أولاً."
+  },
+  "error_segment_decode_failed": {
+    "message": "تعذر فك ترميز مسار اللوحة من العنوان الحالي."
+  },
+  "error_board_access_denied": {
+    "message": "تعذر تحميل بيانات اللوحة. تأكد من تسجيل الدخول إذا كانت لوحة سرية."
+  },
+  "error_network_request_failed": {
+    "message": "تعذر الاتصال بـ Pinterest. تحقق من اتصالك وجلستك النشطة."
+  },
+  "error_http_status": {
+    "message": "أرجع Pinterest رمز حالة غير متوقع: HTTP $1"
+  },
+  "error_response_parse_failed": {
+    "message": "تعذر تحليل استجابة Pinterest."
+  },
+  "error_no_images_in_board": {
+    "message": "لم يتم العثور على صور قابلة للتنزيل في هذه اللوحة."
+  },
+  "error_all_image_downloads_failed": {
+    "message": "تعذر تنزيل أي صورة. تحقق من اتصالك بالشبكة."
+  },
+  "error_archive_creation_failed": {
+    "message": "تعذر إنشاء أرشيف ZIP غير مضغوط."
+  },
+  "error_unexpected": {
+    "message": "حدث خطأ غير متوقع."
+  }
+}
